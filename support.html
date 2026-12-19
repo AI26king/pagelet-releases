@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="data:,">
+  <title>Pagelet Support · 页间.md 技术支持</title>
+  <style>
+    :root {
+      color-scheme: only light;
+      --ink: #26262a;
+      --muted: #525760;
+      --rule: #dcdee1;
+      --accent: #9c411a;
+      font: 106.25%/1.65 system-ui, -apple-system, "PingFang SC", sans-serif;
+      color: var(--ink);
+      background: #f9fafb;
+    }
+    body, h1, h2, p { margin: 0; }
+    main { max-width: 41rem; padding-inline: clamp(1.1rem, 5vw, 3rem); margin: auto; }
+    article:lang(zh-Hans) { line-height: 1.8; }
+    #zh-Hans:not(:target), #zh-Hans:target ~ #en-US { display: none; }
+    header, nav, .brand, footer { display: flex; align-items: center; flex-wrap: wrap; }
+    header, footer { justify-content: space-between; gap: .35rem 1rem; }
+    header { padding: 1.4rem 0; border-bottom: 1px solid var(--rule); }
+    .brand { gap: .6rem; font-size: 1.12rem; font-weight: 650; letter-spacing: -.025em; }
+    .mark {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 2.15rem; height: 2.15rem; border-radius: .52rem;
+      background: #1b1c1f; color: #fafafa;
+      font: 650 .93rem/1 ui-monospace, Menlo, monospace;
+      letter-spacing: -.055em; padding-right: .07rem; box-sizing: border-box;
+    }
+    .mark span { color: #ff8248; }
+    nav, footer { font-size: .9rem; font-weight: 520; }
+    nav { gap: clamp(.85rem, 3vw, 1.5rem); }
+    a { color: var(--accent); text-underline-offset: .21em; overflow-wrap: anywhere; }
+    nav a, footer a {
+      display: inline-flex; min-height: 44px; align-items: center;
+      text-decoration: none; color: var(--muted);
+    }
+    a:hover, a:focus-visible { color: var(--accent); text-decoration: underline; }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: .1rem; }
+    h1 { margin: clamp(2rem, 5vw, 3.2rem) 0 .85rem; font-size: clamp(2rem, 6vw, 2.75rem); }
+    h1, h2 { font-weight: 670; line-height: 1.22; text-wrap: balance; }
+    h1:lang(en) { letter-spacing: -.04em; }
+    h2 { margin: 2.2rem 0 .75rem; font-size: 1.3rem; letter-spacing: -.015em; }
+    p + p { margin-top: .75rem; }
+    .lead { font-size: 1.14rem; line-height: 1.6; text-wrap: balance; }
+    .note { font-size: .94rem; color: var(--muted); }
+    strong { font-weight: 640; }
+    footer { border-top: 1px solid var(--rule); margin-top: 3rem; padding: 1rem 0 2rem; }
+    @media (max-width: 24rem) {
+      header { padding: .8rem 0; gap: .15rem .5rem; }
+      nav { gap: .75rem; }
+      .brand { font-size: 1rem; gap: .4rem; }
+      .mark { width: 1.9rem; height: 1.9rem; font-size: .84rem; }
+    }
+    @media print {
+      :root { background: white; font-size: 11pt; }
+      nav, footer { display: none; }
+      main { max-width: none; padding: 0; }
+      h1, h2, summary { break-after: avoid; }
+      p { orphans: 3; widows: 3; }
+    }
+    .contact { font-size: 1.2rem; line-height: 1.5; font-weight: 570; }
+    .contact a { display: inline-block; padding-block: .25rem; max-width: 100%; }
+    kbd {
+      font: 560 .9em/1.4 system-ui, sans-serif;
+      background: #eff0f2; border: 1px solid var(--rule); border-radius: .32rem;
+      padding: .06em .32em; white-space: nowrap;
+    }
+    details { border-top: 1px solid var(--rule); }
+    details:last-of-type { border-bottom: 1px solid var(--rule); }
+    summary {
+      display: flex; align-items: center; justify-content: space-between;
+      list-style: none; gap: 1rem; padding-block: .95rem;
+      font-weight: 610; line-height: 1.5; cursor: pointer;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--accent); font-size: 1.3rem; line-height: 1; }
+    details[open] summary::after { content: "−"; }
+    details[open] summary { padding-bottom: .45rem; }
+    summary:hover { color: var(--accent); }
+    details p:last-child { padding-bottom: 1.1rem; }
+    footer { border: none; margin-top: .25rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <article id="zh-Hans" lang="zh-Hans" aria-labelledby="title-zh-Hans">
+      <header>
+        <div class="brand"><span class="mark" aria-hidden="true"><span>.</span>md</span>页间.md</div>
+        <nav aria-label="页面与语言"><a href="privacy.html#zh-Hans">隐私政策</a><a lang="en-US" hreflang="en-US" href="#en-US">English</a></nav>
+      </header>
+      <h1 id="title-zh-Hans">技术支持</h1>
+      <p class="lead">有问题或建议？欢迎来信。</p>
+      <p class="contact"><a href="mailto:nlaiking2026@gmail.com">nlaiking2026@gmail.com</a></p>
+      <p class="note">请注明页间版本、macOS 版本、安装渠道和出问题前的操作。无需附上原文件。请先隐去截图里的姓名、路径和私人内容。</p>
+
+      <h2>打开与阅读</h2>
+      <details open>
+        <summary>第一次用，怎么打开和编辑？</summary>
+        <p>页间需要 macOS 14 或更高版本。启动后可点「先看一份示例」，或按 <kbd>⌘O</kbd> 打开一份 Markdown 文件。无需导入或注册。正文默认锁定，按 <kbd>⌘E</kbd> 开始编辑，按 <kbd>⌘S</kbd> 保存，再按 <kbd>⌘E</kbd> 回到阅读模式。</p>
+      </details>
+      <details>
+        <summary>为什么只能看到一个文件？</summary>
+        <p>商店版在沙盒中运行。只选一个文件时，页间可能无权列出旁边的文档。按 <kbd>⌘O</kbd> 选择要浏览的文件夹即可。取消选择也能继续使用当前文档。最近文件无法打开时，请重新选择原文件授权。</p>
+      </details>
+      <details>
+        <summary>图片没有显示，怎么办？</summary>
+        <p>远程图片需联网，确认来源可信后点按加载。本地图片请检查文件位置和相对路径，按提示选择对应图片。文件在 iCloud 云盘时，先确认已下载到本机。</p>
+      </details>
+      <details>
+        <summary>如何对照文档，或把一页放在其他窗口上方？</summary>
+        <p>打开几份文件后，选「显示 → 并排对照…」，最多可同时查看三份。按 <kbd>⌥⌘P</kbd> 开启或退出浮窗。若点击落在下方窗口，移到浮窗右上角的手柄，或按 <kbd>⌥⌘K</kbd> 关闭点击穿透。</p>
+      </details>
+
+      <h2>保存与恢复</h2>
+      <details>
+        <summary>阅读时加的批注会改动文件吗？</summary>
+        <p>会。选中文字，按 <kbd>⌥⇧A</kbd> 选择高亮、评论或摘录。「保存批注」会把批注和相关原文写到当前文件末尾，分享时对方也能看到。要保留一份没有批注的原稿，请先用「文件 → 另存为…」新建副本，再在副本上批注。</p>
+      </details>
+      <details>
+        <summary>提示外部修改或只读，如何保留我的版本？</summary>
+        <p>先保持窗口打开，选「文件 → 另存为…」，在能写入的文件夹中用新名字保存。确认副本内容完整后，再与磁盘上的文件对照。原文件使用的旧编码无法保存新文字时，也可另存为 UTF-8。</p>
+        <p>单个 Markdown 文件上限为 8 MB，包含批注和换行。超过上限时，请先把新增文字复制到新文档并保存，再分拆文件。</p>
+      </details>
+      <details>
+        <summary>如何找回草稿或旧版本？</summary>
+        <p>重新打开原文件，若出现提示，请选「恢复编辑」。未命名草稿会在启动时提示。也可以选「文件 → 打开恢复与历史副本」。<strong>Versions</strong> 保存写回前的旧版本，<strong>Recovered</strong> 保存单独留存的恢复副本，<strong>Drafts</strong> 供应用恢复草稿使用。</p>
+        <p>先把要保留的副本复制到其他位置再打开。清除最近打开记录不会清除这些副本。</p>
+      </details>
+
+      <h2>版本与更新</h2>
+      <details>
+        <summary>两个版本收费吗？如何更新？</summary>
+        <p>两个版本的全部功能都免费，没有广告、内购或订阅。商店版在 Mac App Store 的「更新」中检查。直接下载版使用 Sparkle，可在应用菜单中选择「检查更新…」或开关「自动检查更新」。</p>
+        <p>切换版本前，请保存所有文档，并把需要的恢复副本另存到自己的文件夹。两版的本地草稿、历史副本和设置可能分开存放。</p>
+      </details>
+      <details>
+        <summary>怎样查看版本号和切换语言？</summary>
+        <p>在应用菜单中选「关于页间.md」查看版本号。结束编辑后，选「English / 简体中文」切换界面语言。文件内容不变。</p>
+      </details>
+      <footer><a href="privacy.html#zh-Hans">隐私政策</a><a href="#zh-Hans">回到顶部 ↑</a></footer>
+    </article>
+    <article id="en-US" lang="en-US" aria-labelledby="title-en-US">
+      <header>
+        <div class="brand"><span class="mark" aria-hidden="true"><span>.</span>md</span>Pagelet</div>
+        <nav aria-label="Page and language"><a href="privacy.html#en-US">Privacy Policy</a><a lang="zh-Hans" hreflang="zh-Hans" href="#zh-Hans">简体中文</a></nav>
+      </header>
+      <h1 id="title-en-US">Support</h1>
+      <p class="lead">Have a question or a suggestion? Email Pagelet support.</p>
+      <p class="contact"><a href="mailto:nlaiking2026@gmail.com">nlaiking2026@gmail.com</a></p>
+      <p class="note">Include your Pagelet and macOS versions, where you installed Pagelet from and what you did before the issue appeared. Leave out the original document. Hide names, file paths and private text in any screenshots.</p>
+
+      <h2>Opening and reading files</h2>
+      <details open>
+        <summary>How do I open and edit my first file?</summary>
+        <p>Pagelet requires macOS 14 or later. Choose Read a sample first or press <kbd>⌘O</kbd> to open a Markdown file. No account or import is needed. The body opens locked. Press <kbd>⌘E</kbd> to start editing, <kbd>⌘S</kbd> to save and <kbd>⌘E</kbd> again to return to reading.</p>
+      </details>
+      <details>
+        <summary>Why can I see only one file?</summary>
+        <p>The Mac App Store version runs in a sandbox. Opening one file may leave other files in the folder out of reach. Press <kbd>⌘O</kbd> and choose the folder to browse it. You can cancel and keep using the current document. If a recent file won’t open, select the original file again to renew access.</p>
+      </details>
+      <details>
+        <summary>Why is an image missing?</summary>
+        <p>Remote images need a connection. Click to load an image if you trust its source. For local images, check the file location and relative path, then select the matching image if prompted. For iCloud Drive files, make sure the download has finished.</p>
+      </details>
+      <details>
+        <summary>How can I compare documents or float a page?</summary>
+        <p>Open your files and choose View → Compare Documents… to see up to three together. Press <kbd>⌥⌘P</kbd> to toggle Float on Top. If clicks reach the window below, hover over the handle at the top right of the floating window or press <kbd>⌥⌘K</kbd> to turn off Click Through.</p>
+      </details>
+
+      <h2>Saving and recovery</h2>
+      <details>
+        <summary>Does adding a note in reading mode change the file?</summary>
+        <p>Yes. Select text and press <kbd>⌥⇧A</kbd> to highlight, comment or make an excerpt. Save annotation writes the note and related text to the end of the current file. Anyone you share it with can read them. To keep an unmarked original, use File → Save As… first and annotate the copy.</p>
+      </details>
+      <details>
+        <summary>How do I keep my edits after a conflict or read-only warning?</summary>
+        <p>Keep the window open. Choose File → Save As… and use a new name in a writable folder. Check the copy before comparing it with the file on disk. Save As also creates a UTF-8 copy if the old encoding can’t represent new text.</p>
+        <p>The limit is 8 MB per Markdown file, including annotations and line endings. If you exceed it, copy your additions into a new document and save it before splitting the file.</p>
+      </details>
+      <details>
+        <summary>Where can I find drafts and earlier versions?</summary>
+        <p>Reopen the original file and choose Restore edits if prompted. Pagelet offers untitled drafts at launch. You can also choose File → Open Recovery &amp; History. <strong>Versions</strong> holds previous versions, <strong>Recovered</strong> holds separate recovery copies and <strong>Drafts</strong> is used for draft recovery.</p>
+        <p>Copy the version you want to keep to another folder before opening it. Clearing recent files leaves these copies in place.</p>
+      </details>
+
+      <h2>Versions and updates</h2>
+      <details>
+        <summary>Are both versions free? How do I update?</summary>
+        <p>Both versions include all features for free, with no ads, purchases or subscriptions. For the store version, open Updates in the Mac App Store. The direct download uses Sparkle. In the app menu, choose Check for Updates… or toggle Automatically Check for Updates.</p>
+        <p>Before switching versions, save all documents and copy any recovery files you need into your own folder. The two versions may keep separate local drafts, history and preferences.</p>
+      </details>
+      <details>
+        <summary>Where do I find the version number or change languages?</summary>
+        <p>Choose About Pagelet in the app menu for the version number. After editing, choose English / 简体中文 in that menu to switch interface languages. This leaves your text unchanged.</p>
+      </details>
+      <footer><a href="privacy.html#en-US">Privacy Policy</a><a href="#en-US">Back to top ↑</a></footer>
+    </article>
+  </main>
+</body>
+</html>
